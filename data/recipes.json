@@ -1,0 +1,117 @@
+[
+    {
+        "id": "1",
+        "title": "Koba Aina Maison",
+        "image": "assets/img/koba-aina.jpg",
+        "time": "20 min",
+        "cost": "400 Ar",
+        "age_group": "6-11 mois",
+        "rating": 4.8,
+        "ingredients": [
+            { "name": "Farine de maïs", "amount": "40g" },
+            { "name": "Poudre d'arachide", "amount": "10g" },
+            { "name": "Sucre", "amount": "10g" },
+            { "name": "Huile (enrichie si possible)", "amount": "1 c.à.c" },
+            { "name": "Eau potable", "amount": "200ml" }
+        ],
+        "steps": [
+            "Mélanger la farine de maïs, la poudre d'arachide et le sucre.",
+            "Ajouter l'eau peu à peu en remuant pour éviter les grumeaux.",
+            "Cuire à feu doux pendant 15 minutes en remuant constamment.",
+            "Retirer du feu, ajouter l'huile et bien mélanger.",
+            "Laisser tiédir avant de donner à l'enfant."
+        ],
+        "nutrition": {
+            "calories": "210 kcal",
+            "proteins": "6g",
+            "vitamins": "Riche en énergie et lipides sains"
+        },
+        "description": "Une bouillie enrichie traditionnelle, parfaite pour commencer la diversification alimentaire avec des produits locaux et peu coûteux."
+    },
+    {
+        "id": "2",
+        "title": "Vary amin'anana amélioré au niébé",
+        "image": "assets/img/vary-anana.jpg",
+        "time": "45 min",
+        "cost": "800 Ar",
+        "age_group": "12-23 mois",
+        "rating": 4.9,
+        "ingredients": [
+            { "name": "Riz blanc", "amount": "1 tasse" },
+            { "name": "Brèdes (Anamamy ou Anantsonga)", "amount": "1 botte" },
+            { "name": "Niébé (Lozy) bouilli", "amount": "1/2 tasse" },
+            { "name": "Poudre de petit poisson (Tsivakiny)", "amount": "1 c.à.s" },
+            { "name": "Huile", "amount": "1 c.à.s" },
+            { "name": "Sel", "amount": "Une pincée" }
+        ],
+        "steps": [
+            "Laver le riz et le cuire avec beaucoup d'eau (façon vary sosoa).",
+            "Laver soigneusement les brèdes et les hacher finement.",
+            "Quand le riz est presque cuit, ajouter les brèdes, le niébé déjà bouilli et l'huile.",
+            "Ajouter la poudre de poisson pour le calcium et les protéines.",
+            "Laisser mijoter jusqu'à ce que tout soit très tendre.",
+            "Écraser légèrement si l'enfant a du mal à mâcher."
+        ],
+        "nutrition": {
+            "calories": "320 kcal",
+            "proteins": "12g",
+            "vitamins": "Riche en Fer (brèdes + niébé) et Calcium (poisson)"
+        },
+        "description": "Le plat national malgache revisité pour lutter contre la malnutrition infantile grâce à l'ajout de protéines végétales et animales accessibles."
+    },
+    {
+        "id": "3",
+        "title": "Purée de Patate Douce et Arachide",
+        "image": "assets/img/patate-douce.jpg",
+        "time": "30 min",
+        "cost": "500 Ar",
+        "age_group": "6-11 mois",
+        "rating": 4.7,
+        "ingredients": [
+            { "name": "Patate douce (à chair orange de préférence)", "amount": "200g" },
+            { "name": "Pâte d'arachide pure", "amount": "1 c.à.s" },
+            { "name": "Lait maternel ou eau", "amount": "Un peu" }
+        ],
+        "steps": [
+            "Bien laver, éplucher et couper la patate douce en dés.",
+            "Faire bouillir ou cuire à la vapeur jusqu'à ce qu'elle soit très tendre.",
+            "Écraser la patate douce à la fourchette pour obtenir une purée lisse.",
+            "Ajouter la pâte d'arachide et diluer avec un peu d'eau de cuisson ou de lait maternel."
+        ],
+        "nutrition": {
+            "calories": "250 kcal",
+            "proteins": "5g",
+            "vitamins": "Excellente source de Vitamine A (si patate orange)"
+        },
+        "description": "Une recette naturellement sucrée que les bébés adorent, très énergétique et excellente pour la vue et l'immunité."
+    },
+    {
+        "id": "4",
+        "title": "Soupe Anti-Malnutrition (Manioc, Viande, Brèdes)",
+        "image": "assets/img/soupe-manioc.jpg",
+        "time": "60 min",
+        "cost": "1200 Ar",
+        "age_group": "24-59 mois",
+        "rating": 4.6,
+        "ingredients": [
+            { "name": "Manioc", "amount": "200g" },
+            { "name": "Viande de zébu ou abats (foie)", "amount": "50g" },
+            { "name": "Brèdes variées", "amount": "1 poignée" },
+            { "name": "Tomate", "amount": "1" },
+            { "name": "Huile", "amount": "1 c.à.s" }
+        ],
+        "steps": [
+            "Couper la viande en très petits dés, laver et éplucher le manioc.",
+            "Faire revenir la tomate et la viande dans l'huile.",
+            "Ajouter l'eau et le manioc et laisser cuire longtemps jusqu'à ce que le manioc s'écrase facilement.",
+            "Ajouter les brèdes hachées 10 minutes avant la fin de la cuisson.",
+            "Écraser le tout pour faire une soupe épaisse (potage)."
+        ],
+        "nutrition": {
+            "calories": "380 kcal",
+            "proteins": "15g",
+            "vitamins": "Fer héminique (viande) très bien absorbé"
+        },
+        "description": "Une soupe complète et nourrissante pour les enfants plus grands. L'utilisation du foie est recommandée car très riche en fer."
+    }
+]

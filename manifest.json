@@ -1,0 +1,22 @@
+{
+    "name": "Sakafo Mahasalama",
+    "short_name": "Sakafo",
+    "description": "Recettes locales enrichies et éducation nutritionnelle pour lutter contre la malnutrition à Madagascar.",
+    "start_url": "./index.php",
+    "display": "standalone",
+    "background_color": "#FCF9F3",
+    "theme_color": "#2E7D32",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "./assets/icons/icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "./assets/icons/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

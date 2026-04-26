@@ -1,0 +1,26 @@
+[
+    {
+        "id": "1",
+        "title": "Pourquoi enrichir les repas de bébé ?",
+        "category": "Nutrition Base",
+        "image": "assets/img/edu-1.jpg",
+        "summary": "Découvrez pourquoi le riz seul ou le manioc seul ne suffisent pas pour la croissance de votre enfant.",
+        "content": "A partir de 6 mois, le lait maternel ne suffit plus pour couvrir tous les besoins de l'enfant qui grandit vite. Le riz (vary) ou le manioc donnent de l'énergie (pour bouger), mais ne construisent pas le corps (muscles, cerveau). \n\nIl faut ajouter des aliments de construction : \n- Protéines : Haricots (niébé/lozy), arachides, petits poissons séchés, œufs, ou petite viande.\n- Vitamines : Brèdes (anana), légumes colorés (carottes, courges, patate douce orange).\n- Lipides : Un peu d'huile est nécessaire pour absorber certaines vitamines et donner de l'énergie concentrée."
+    },
+    {
+        "id": "2",
+        "title": "Les Signes de la Malnutrition",
+        "category": "Alerte Santé",
+        "image": "assets/img/edu-2.jpg",
+        "summary": "Apprenez à reconnaître si votre enfant souffre de malnutrition chronique ou aiguë.",
+        "content": "La malnutrition n'est pas toujours visible au premier coup d'œil.\n\nSignes de malnutrition chronique (Retard de croissance) :\n- L'enfant est trop petit pour son âge.\n- Il tombe malade très souvent.\n- Développement ralenti (marche plus tard, parle plus tard).\n\nSignes de malnutrition aiguë :\n- Perte de poids rapide, très maigre (émaciation).\n- Gonflement des pieds ou du visage (œdème - signe très grave !).\n- Cheveux très cassants, devenant roux/clairs sans raison.\n- L'enfant est apathique (ne joue plus, trop calme).\n\nSi vous voyez ces signes graves, allez immédiatement au Centre de Santé de Base (CSB) le plus proche !"
+    },
+    {
+        "id": "3",
+        "title": "Guide des Portions (6 à 23 mois)",
+        "category": "Pratique",
+        "image": "assets/img/edu-3.jpg",
+        "summary": "Combien de fois par jour et quelle quantité donner à manger selon l'âge ?",
+        "content": "En plus de l'allaitement maternel continu :\n\n- 6 à 8 mois : 2 à 3 repas par jour. Commencez par 2-3 cuillères à soupe, pour arriver progressivement à 1/2 tasse par repas (bol de 250ml).\n- 9 à 11 mois : 3 à 4 repas par jour + 1 collation. Environ 1/2 tasse (bol de 250ml) par repas.\n- 12 à 23 mois : 3 à 4 repas par jour + 1 à 2 collations. Environ 3/4 de tasse à 1 tasse pleine par repas."
+    }
+]
